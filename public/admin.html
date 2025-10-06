@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard - E-Voting</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Admin Dashboard</h2>
+    
+    <div id="addCandidateSection">
+      <h3>Add Candidate</h3>
+      <input type="text" id="candidateName" placeholder="Candidate Name">
+      <input type="text" id="candidateParty" placeholder="Party Name">
+      <button onclick="addCandidate()">Add Candidate</button>
+      <p id="candidateMessage"></p>
+    </div>
+
+    <div id="usersSection">
+      <h3>All Users</h3>
+      <div id="usersList"></div>
+    </div>
+
+    <button onclick="logout()">Logout</button>
+  </div>
+  <script src="js/admin.js"></script>
+</body>
+</html>
